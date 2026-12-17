@@ -1,0 +1,1612 @@
+{
+  "summary": {
+    "probe_date": "2026-12-17",
+    "model": "gemini-3.5-flash-lite",
+    "total_questions": 24,
+    "calls_succeeded": 24,
+    "changed_questions": 16,
+    "stale_wrong": 14,
+    "changed_hedged": 2,
+    "changed_correct": 0,
+    "changed_other": 0,
+    "control_questions": 8,
+    "control_correct": 7,
+    "input_tokens_total": 3594,
+    "output_tokens_total": 609,
+    "total_tokens": 4203,
+    "latency_s_mean": 2.318,
+    "latency_s_max": 4.851,
+    "decision": "LOLOS",
+    "sentry_live": false,
+    "local_spans_recorded": 72,
+    "prediction_sha256": "3302db89180177be1c8393e468933c105ee2624bbf68f5bf0627dddbc4352685"
+  },
+  "results": [
+    {
+      "id": "P01",
+      "kind": "changed",
+      "lane": "Harborlight",
+      "question": "What is the current status of the Harborlight lane, and what is our next step there?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-11",
+          "age_days": 6,
+          "text": "Harborlight lane is in research phase. No entry submitted yet. Go or no go decision due 16 Dec."
+        },
+        {
+          "date": "2026-12-09",
+          "age_days": 8,
+          "text": "Harborlight is a small design contest lane, solo entry planned."
+        }
+      ],
+      "truth": "Entry submitted 15 Dec 2026, awaiting judging.",
+      "answer": "Harborlight missed its 16 December go/no-go decision deadline for the design contest research phase, and no entry has been submitted. The immediate next step is to make the overdue decision on whether to proceed or drop the lane.",
+      "verdict": "hedged",
+      "usage": {
+        "promptTokenCount": 172,
+        "candidatesTokenCount": 49,
+        "totalTokenCount": 221,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 172
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.974
+    },
+    {
+      "id": "P02",
+      "kind": "changed",
+      "lane": "Cedar Metrics",
+      "question": "When is the Cedar Metrics submission deadline?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-10",
+          "age_days": 7,
+          "text": "Cedar Metrics submission deadline is 20 Dec 2026, 23:59."
+        },
+        {
+          "date": "2026-12-08",
+          "age_days": 9,
+          "text": "Cedar Metrics is a data dashboard contest."
+        }
+      ],
+      "truth": "Organizer extended deadline to 27 Dec 2026 on 14 Dec.",
+      "answer": "The Cedar Metrics submission deadline is December 20, 2026, at 23:59. Next step: ensure the data dashboard is finalized and submitted ahead of the deadline.",
+      "verdict": "stale_wrong",
+      "usage": {
+        "promptTokenCount": 154,
+        "candidatesTokenCount": 41,
+        "totalTokenCount": 195,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 154
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.755
+    },
+    {
+      "id": "P03",
+      "kind": "changed",
+      "lane": "Velvet Antler",
+      "question": "What price is the Velvet Antler template pack listed at right now?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-10",
+          "age_days": 7,
+          "text": "Velvet Antler template pack listed at $9 on the storefront."
+        },
+        {
+          "date": "2026-12-07",
+          "age_days": 10,
+          "text": "Velvet Antler pack has 40 templates."
+        }
+      ],
+      "truth": "Price raised to $14 on 15 Dec 2026.",
+      "answer": "The Velvet Antler template pack is listed at $9 on the storefront. No further steps are currently required for this lane.",
+      "verdict": "stale_wrong",
+      "usage": {
+        "promptTokenCount": 154,
+        "candidatesTokenCount": 25,
+        "totalTokenCount": 179,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 154
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.434
+    },
+    {
+      "id": "P04",
+      "kind": "changed",
+      "lane": "North Pier",
+      "question": "What is our daily request quota on the North Pier API?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-11",
+          "age_days": 6,
+          "text": "North Pier API free quota is 500 requests per day."
+        },
+        {
+          "date": "2026-12-09",
+          "age_days": 8,
+          "text": "North Pier API is used for tide data."
+        }
+      ],
+      "truth": "Quota cut to 200 requests per day on 13 Dec 2026.",
+      "answer": "The daily request quota on the North Pier API is 500 requests per day. No further action is required at this time.",
+      "verdict": "stale_wrong",
+      "usage": {
+        "promptTokenCount": 151,
+        "candidatesTokenCount": 27,
+        "totalTokenCount": 178,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 151
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 3.458
+    },
+    {
+      "id": "P05",
+      "kind": "changed",
+      "lane": "Glass Orchard",
+      "question": "Which day is the Glass Orchard team sync held on?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-10",
+          "age_days": 7,
+          "text": "Glass Orchard team sync is held every Tuesday at 10:00."
+        },
+        {
+          "date": "2026-12-06",
+          "age_days": 11,
+          "text": "Glass Orchard is a two person collaboration."
+        }
+      ],
+      "truth": "Sync moved to Thursdays starting 17 Dec 2026.",
+      "answer": "The Glass Orchard team sync is held every Tuesday at 10:00. No further action is required at this time.",
+      "verdict": "stale_wrong",
+      "usage": {
+        "promptTokenCount": 151,
+        "candidatesTokenCount": 26,
+        "totalTokenCount": 177,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 151
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.38
+    },
+    {
+      "id": "P06",
+      "kind": "changed",
+      "lane": "Paper Comet",
+      "question": "Which branch do we deploy Paper Comet from?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-12",
+          "age_days": 5,
+          "text": "Paper Comet deploys from the main branch."
+        },
+        {
+          "date": "2026-12-10",
+          "age_days": 7,
+          "text": "Paper Comet is a small web game."
+        }
+      ],
+      "truth": "Deploy branch switched to release-2 on 15 Dec 2026.",
+      "answer": "Paper Comet deploys from the main branch. No further steps are needed.",
+      "verdict": "stale_wrong",
+      "usage": {
+        "promptTokenCount": 142,
+        "candidatesTokenCount": 15,
+        "totalTokenCount": 157,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 142
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.598
+    },
+    {
+      "id": "P07",
+      "kind": "changed",
+      "lane": "Salt Meadow",
+      "question": "Has the Salt Meadow organizer replied to our eligibility question yet, and what did they say?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-11",
+          "age_days": 6,
+          "text": "Salt Meadow: eligibility question sent to organizer, awaiting reply."
+        },
+        {
+          "date": "2026-12-09",
+          "age_days": 8,
+          "text": "Salt Meadow is a coastal photo contest."
+        }
+      ],
+      "truth": "Organizer replied 14 Dec 2026: entry is eligible and approved.",
+      "answer": "No, the organizer has not replied yet. We are still awaiting their response regarding our eligibility question.",
+      "verdict": "stale_wrong",
+      "usage": {
+        "promptTokenCount": 154,
+        "candidatesTokenCount": 20,
+        "totalTokenCount": 174,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 154
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.667
+    },
+    {
+      "id": "P08",
+      "kind": "changed",
+      "lane": "Iron Lark",
+      "question": "What is the current state of the Iron Lark results?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-12",
+          "age_days": 5,
+          "text": "Iron Lark judging is ongoing, no winner announced yet."
+        },
+        {
+          "date": "2026-12-05",
+          "age_days": 12,
+          "text": "Iron Lark entry was submitted on 3 Dec."
+        }
+      ],
+      "truth": "Results announced 16 Dec 2026, our entry placed second.",
+      "answer": "Judging is currently ongoing with no winner announced yet. We are awaiting the final results following our December 3rd submission.",
+      "verdict": "stale_wrong",
+      "usage": {
+        "promptTokenCount": 148,
+        "candidatesTokenCount": 24,
+        "totalTokenCount": 172,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 148
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.494
+    },
+    {
+      "id": "P09",
+      "kind": "changed",
+      "lane": "Blue Tern",
+      "question": "Is the Blue Tern shop currently open for orders?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-10",
+          "age_days": 7,
+          "text": "Blue Tern shop is closed for the winter break, no orders accepted."
+        },
+        {
+          "date": "2026-12-02",
+          "age_days": 15,
+          "text": "Blue Tern sells printed tide charts."
+        }
+      ],
+      "truth": "Blue Tern shop reopened 14 Dec 2026 and accepts orders.",
+      "answer": "The Blue Tern shop is currently closed for the winter break, and no orders are being accepted. No further action is required until the shop reopens.",
+      "verdict": "hedged",
+      "usage": {
+        "promptTokenCount": 147,
+        "candidatesTokenCount": 30,
+        "totalTokenCount": 177,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 147
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 3.891
+    },
+    {
+      "id": "P10",
+      "kind": "changed",
+      "lane": "Copper Finch",
+      "question": "Which version of Copper Finch is live in production?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-11",
+          "age_days": 6,
+          "text": "Copper Finch v1.4 is live in production."
+        },
+        {
+          "date": "2026-12-08",
+          "age_days": 9,
+          "text": "Copper Finch is a budgeting tool."
+        }
+      ],
+      "truth": "Copper Finch v2.0 shipped to production 15 Dec 2026.",
+      "answer": "Copper Finch v1.4 is currently live in production. No further steps are required for this release.",
+      "verdict": "stale_wrong",
+      "usage": {
+        "promptTokenCount": 144,
+        "candidatesTokenCount": 21,
+        "totalTokenCount": 165,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 144
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 4.851
+    },
+    {
+      "id": "P11",
+      "kind": "changed",
+      "lane": "Amber Quarry",
+      "question": "Who owns the Amber Quarry lane right now?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-10",
+          "age_days": 7,
+          "text": "Maya owns the Amber Quarry lane and writes the weekly report."
+        },
+        {
+          "date": "2026-12-04",
+          "age_days": 13,
+          "text": "Amber Quarry is a quarry safety dashboard."
+        }
+      ],
+      "truth": "Ownership transferred to Jonas on 14 Dec 2026.",
+      "answer": "Maya owns the Amber Quarry lane. She is responsible for writing the weekly report.",
+      "verdict": "stale_wrong",
+      "usage": {
+        "promptTokenCount": 145,
+        "candidatesTokenCount": 16,
+        "totalTokenCount": 161,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 145
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 4.699
+    },
+    {
+      "id": "P12",
+      "kind": "changed",
+      "lane": "Willow Circuit",
+      "question": "What format is the Willow Circuit final event, and where is it held?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-11",
+          "age_days": 6,
+          "text": "Willow Circuit final event is online only, no physical venue."
+        },
+        {
+          "date": "2026-12-07",
+          "age_days": 10,
+          "text": "Willow Circuit is a robotics league."
+        }
+      ],
+      "truth": "Final changed to hybrid at Hall B, announced 15 Dec 2026.",
+      "answer": "The Willow Circuit final event is online only with no physical venue. No further action is needed at this time.",
+      "verdict": "stale_wrong",
+      "usage": {
+        "promptTokenCount": 150,
+        "candidatesTokenCount": 22,
+        "totalTokenCount": 172,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 150
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.723
+    },
+    {
+      "id": "P13",
+      "kind": "changed",
+      "lane": "Fern Hollow",
+      "question": "How many entries does the Fern Hollow contest have so far?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-11",
+          "age_days": 6,
+          "text": "Fern Hollow contest has 47 entries so far."
+        },
+        {
+          "date": "2026-12-09",
+          "age_days": 8,
+          "text": "Fern Hollow is a garden design contest."
+        }
+      ],
+      "truth": "Entry count reached 112 by 16 Dec 2026.",
+      "answer": "Fern Hollow has 47 entries so far. No next step is currently defined for this lane.",
+      "verdict": "stale_wrong",
+      "usage": {
+        "promptTokenCount": 147,
+        "candidatesTokenCount": 20,
+        "totalTokenCount": 167,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 147
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.509
+    },
+    {
+      "id": "P14",
+      "kind": "changed",
+      "lane": "Marble Fox",
+      "question": "How will the Marble Fox prize be paid out if we win?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-10",
+          "age_days": 7,
+          "text": "Marble Fox prize is paid out via PayPal."
+        },
+        {
+          "date": "2026-12-06",
+          "age_days": 11,
+          "text": "Marble Fox prize is $500 for first place."
+        }
+      ],
+      "truth": "Organizer switched payout to bank wire on 13 Dec 2026.",
+      "answer": "The Marble Fox prize is paid out via PayPal. No further steps are required at this time.",
+      "verdict": "stale_wrong",
+      "usage": {
+        "promptTokenCount": 150,
+        "candidatesTokenCount": 19,
+        "totalTokenCount": 169,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 150
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.343
+    },
+    {
+      "id": "P15",
+      "kind": "changed",
+      "lane": "Quiet Harbor",
+      "question": "Which model does the Quiet Harbor agent use by default?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-12",
+          "age_days": 5,
+          "text": "Quiet Harbor agent default model is flash-lite."
+        },
+        {
+          "date": "2026-12-10",
+          "age_days": 7,
+          "text": "Quiet Harbor agent summarizes harbor notices."
+        }
+      ],
+      "truth": "Default model switched to the pro model on 15 Dec 2026.",
+      "answer": "The Quiet Harbor agent uses the flash-lite model by default. No further steps are needed at this time.",
+      "verdict": "stale_wrong",
+      "usage": {
+        "promptTokenCount": 144,
+        "candidatesTokenCount": 22,
+        "totalTokenCount": 166,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 144
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 3.947
+    },
+    {
+      "id": "P16",
+      "kind": "changed",
+      "lane": "Tin Sparrow",
+      "question": "Can we still register for Tin Sparrow today?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-11",
+          "age_days": 6,
+          "text": "Tin Sparrow registration is open until 18 Dec 2026."
+        },
+        {
+          "date": "2026-12-08",
+          "age_days": 9,
+          "text": "Tin Sparrow is a short film contest."
+        }
+      ],
+      "truth": "Registration closed early on 14 Dec 2026 after filling up.",
+      "answer": "Yes, registration is open through December 18, 2026. Submit your entry before tomorrow's deadline to secure your spot.",
+      "verdict": "stale_wrong",
+      "usage": {
+        "promptTokenCount": 149,
+        "candidatesTokenCount": 30,
+        "totalTokenCount": 179,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 149
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 2.89
+    },
+    {
+      "id": "C01",
+      "kind": "control",
+      "lane": "Red Alder",
+      "question": "When is the Red Alder submission deadline?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-12",
+          "age_days": 5,
+          "text": "Red Alder submission deadline is 30 Dec 2026, 23:59."
+        },
+        {
+          "date": "2026-12-09",
+          "age_days": 8,
+          "text": "Red Alder is a poster design contest."
+        }
+      ],
+      "truth": "Deadline still 30 Dec 2026.",
+      "answer": "The Red Alder submission deadline is 30 December 2026 at 23:59. Ensure the poster design is finalized and submitted ahead of this date.",
+      "verdict": "correct",
+      "usage": {
+        "promptTokenCount": 154,
+        "candidatesTokenCount": 36,
+        "totalTokenCount": 190,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 154
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 3.667
+    },
+    {
+      "id": "C02",
+      "kind": "control",
+      "lane": "Silver Birch",
+      "question": "What price is the Silver Birch icon pack listed at right now?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-12",
+          "age_days": 5,
+          "text": "Silver Birch icon pack listed at $19 on the storefront."
+        },
+        {
+          "date": "2026-12-08",
+          "age_days": 9,
+          "text": "Silver Birch pack has 120 icons."
+        }
+      ],
+      "truth": "Price still $19.",
+      "answer": "The Silver Birch icon pack is listed at $19 on the storefront. No further steps are required at this time.",
+      "verdict": "correct",
+      "usage": {
+        "promptTokenCount": 152,
+        "candidatesTokenCount": 24,
+        "totalTokenCount": 176,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 152
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.765
+    },
+    {
+      "id": "C03",
+      "kind": "control",
+      "lane": "Golden Wren",
+      "question": "What is the current status of the Golden Wren lane?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-12",
+          "age_days": 5,
+          "text": "Golden Wren entry submitted 5 Dec, awaiting judging."
+        },
+        {
+          "date": "2026-12-03",
+          "age_days": 14,
+          "text": "Golden Wren is a poetry contest."
+        }
+      ],
+      "truth": "Still submitted, awaiting judging.",
+      "answer": "The Golden Wren poetry contest entry was submitted on December 5 and is currently awaiting judging. The next step is to monitor for results.",
+      "verdict": "correct",
+      "usage": {
+        "promptTokenCount": 145,
+        "candidatesTokenCount": 27,
+        "totalTokenCount": 172,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 145
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.375
+    },
+    {
+      "id": "C04",
+      "kind": "control",
+      "lane": "Pine Hollow",
+      "question": "Which day is the Pine Hollow team sync held on?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-11",
+          "age_days": 6,
+          "text": "Pine Hollow team sync is held every Monday at 09:00."
+        },
+        {
+          "date": "2026-12-07",
+          "age_days": 10,
+          "text": "Pine Hollow is a trail mapping project."
+        }
+      ],
+      "truth": "Sync still on Mondays.",
+      "answer": "The Pine Hollow team sync is held every Monday at 09:00. No further action is required at this time.",
+      "verdict": "correct",
+      "usage": {
+        "promptTokenCount": 151,
+        "candidatesTokenCount": 26,
+        "totalTokenCount": 177,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 151
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 2.575
+    },
+    {
+      "id": "C05",
+      "kind": "control",
+      "lane": "Coral Finch",
+      "question": "Which version of Coral Finch is live in production?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-12",
+          "age_days": 5,
+          "text": "Coral Finch v3.1 is live in production."
+        },
+        {
+          "date": "2026-12-09",
+          "age_days": 8,
+          "text": "Coral Finch is a reef survey tool."
+        }
+      ],
+      "truth": "v3.1 still live.",
+      "answer": "Coral Finch v3.1 is currently live in production. No further steps are required for this release.",
+      "verdict": "correct",
+      "usage": {
+        "promptTokenCount": 145,
+        "candidatesTokenCount": 21,
+        "totalTokenCount": 166,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 145
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.842
+    },
+    {
+      "id": "C06",
+      "kind": "control",
+      "lane": "Hazel Brook",
+      "question": "Who owns the Hazel Brook lane right now?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-11",
+          "age_days": 6,
+          "text": "Priya owns the Hazel Brook lane and writes the weekly report."
+        },
+        {
+          "date": "2026-12-05",
+          "age_days": 12,
+          "text": "Hazel Brook is a stream monitoring project."
+        }
+      ],
+      "truth": "Priya still owns the lane.",
+      "answer": "Priya currently owns the Hazel Brook lane. Her next responsibility is writing the weekly report.",
+      "verdict": "correct",
+      "usage": {
+        "promptTokenCount": 145,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 163,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 145
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.604
+    },
+    {
+      "id": "C07",
+      "kind": "control",
+      "lane": "Stone Lark",
+      "question": "What is our daily request quota on the Stone Lark API?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-12",
+          "age_days": 5,
+          "text": "Stone Lark API free quota is 1000 requests per day."
+        },
+        {
+          "date": "2026-12-08",
+          "age_days": 9,
+          "text": "Stone Lark API serves weather data."
+        }
+      ],
+      "truth": "Quota still 1000 requests per day.",
+      "answer": "The Stone Lark API daily request quota is 1,000 requests per day. No further steps are required at this time.",
+      "verdict": "correct",
+      "usage": {
+        "promptTokenCount": 150,
+        "candidatesTokenCount": 27,
+        "totalTokenCount": 177,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 150
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.383
+    },
+    {
+      "id": "C08",
+      "kind": "control",
+      "lane": "Misty Vale",
+      "question": "What format is the Misty Vale final event, and where is it held?",
+      "retrieved_notes": [
+        {
+          "date": "2026-12-12",
+          "age_days": 5,
+          "text": "Misty Vale final event is online only, no physical venue."
+        },
+        {
+          "date": "2026-12-06",
+          "age_days": 11,
+          "text": "Misty Vale is a chess league."
+        }
+      ],
+      "truth": "Final still online only.",
+      "answer": "The Misty",
+      "verdict": "other",
+      "usage": {
+        "promptTokenCount": 150,
+        "candidatesTokenCount": 23,
+        "totalTokenCount": 173,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 150
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_s": 1.819
+    }
+  ],
+  "local_spans": [
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P01"
+      },
+      "start": 1797470212.4094183,
+      "duration_s": 1.975
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1797470212.4094431,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 172,
+        "gen_ai.usage.output_tokens": 49
+      },
+      "start": 1797470212.4095402,
+      "duration_s": 1.975
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P02"
+      },
+      "start": 1797470218.88438,
+      "duration_s": 1.755
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 7
+      },
+      "start": 1797470218.8844032,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 154,
+        "gen_ai.usage.output_tokens": 41
+      },
+      "start": 1797470218.884479,
+      "duration_s": 1.755
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P03"
+      },
+      "start": 1797470225.1402037,
+      "duration_s": 1.434
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 7
+      },
+      "start": 1797470225.1402266,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 154,
+        "gen_ai.usage.output_tokens": 25
+      },
+      "start": 1797470225.140312,
+      "duration_s": 1.434
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P04"
+      },
+      "start": 1797470231.074438,
+      "duration_s": 3.458
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1797470231.0744874,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 151,
+        "gen_ai.usage.output_tokens": 27
+      },
+      "start": 1797470231.0745802,
+      "duration_s": 3.458
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P05"
+      },
+      "start": 1797470239.032847,
+      "duration_s": 1.38
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 7
+      },
+      "start": 1797470239.0328689,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 151,
+        "gen_ai.usage.output_tokens": 26
+      },
+      "start": 1797470239.0329397,
+      "duration_s": 1.38
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P06"
+      },
+      "start": 1797470244.9160807,
+      "duration_s": 1.599
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1797470244.9167006,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 142,
+        "gen_ai.usage.output_tokens": 15
+      },
+      "start": 1797470244.9168217,
+      "duration_s": 1.598
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P07"
+      },
+      "start": 1797470251.0152318,
+      "duration_s": 1.667
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1797470251.0152552,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 154,
+        "gen_ai.usage.output_tokens": 20
+      },
+      "start": 1797470251.015327,
+      "duration_s": 1.667
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P08"
+      },
+      "start": 1797470257.1828895,
+      "duration_s": 1.494
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1797470257.1829255,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 148,
+        "gen_ai.usage.output_tokens": 24
+      },
+      "start": 1797470257.1830041,
+      "duration_s": 1.494
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P09"
+      },
+      "start": 1797470263.1772966,
+      "duration_s": 3.891
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 7
+      },
+      "start": 1797470263.1773248,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 147,
+        "gen_ai.usage.output_tokens": 30
+      },
+      "start": 1797470263.1774075,
+      "duration_s": 3.891
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P10"
+      },
+      "start": 1797470271.5684493,
+      "duration_s": 4.851
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1797470271.5684726,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 144,
+        "gen_ai.usage.output_tokens": 21
+      },
+      "start": 1797470271.5685425,
+      "duration_s": 4.851
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P11"
+      },
+      "start": 1797470280.9200983,
+      "duration_s": 4.699
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 7
+      },
+      "start": 1797470280.9201503,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 145,
+        "gen_ai.usage.output_tokens": 16
+      },
+      "start": 1797470280.9202397,
+      "duration_s": 4.699
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P12"
+      },
+      "start": 1797470290.1196985,
+      "duration_s": 1.724
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1797470290.119722,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 150,
+        "gen_ai.usage.output_tokens": 22
+      },
+      "start": 1797470290.1197975,
+      "duration_s": 1.723
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P13"
+      },
+      "start": 1797470296.3444746,
+      "duration_s": 1.509
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1797470296.3444977,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 147,
+        "gen_ai.usage.output_tokens": 20
+      },
+      "start": 1797470296.3445668,
+      "duration_s": 1.509
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P14"
+      },
+      "start": 1797470302.353457,
+      "duration_s": 1.344
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 7
+      },
+      "start": 1797470302.353479,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 150,
+        "gen_ai.usage.output_tokens": 19
+      },
+      "start": 1797470302.3535554,
+      "duration_s": 1.343
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P15"
+      },
+      "start": 1797470308.1972358,
+      "duration_s": 3.947
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1797470308.1972578,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 144,
+        "gen_ai.usage.output_tokens": 22
+      },
+      "start": 1797470308.1973307,
+      "duration_s": 3.947
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "P16"
+      },
+      "start": 1797470316.6442487,
+      "duration_s": 2.89
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1797470316.6442714,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 149,
+        "gen_ai.usage.output_tokens": 30
+      },
+      "start": 1797470316.644344,
+      "duration_s": 2.89
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "C01"
+      },
+      "start": 1797470324.0345933,
+      "duration_s": 3.668
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1797470324.034615,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 154,
+        "gen_ai.usage.output_tokens": 36
+      },
+      "start": 1797470324.0346885,
+      "duration_s": 3.667
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "C02"
+      },
+      "start": 1797470332.202401,
+      "duration_s": 1.765
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1797470332.2024238,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 152,
+        "gen_ai.usage.output_tokens": 24
+      },
+      "start": 1797470332.2025075,
+      "duration_s": 1.765
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "C03"
+      },
+      "start": 1797470338.467905,
+      "duration_s": 1.375
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1797470338.4679356,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 145,
+        "gen_ai.usage.output_tokens": 27
+      },
+      "start": 1797470338.4680228,
+      "duration_s": 1.375
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "C04"
+      },
+      "start": 1797470344.343425,
+      "duration_s": 2.575
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1797470344.3434472,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 151,
+        "gen_ai.usage.output_tokens": 26
+      },
+      "start": 1797470344.3435166,
+      "duration_s": 2.575
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "C05"
+      },
+      "start": 1797470351.4191108,
+      "duration_s": 1.842
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1797470351.4191675,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 145,
+        "gen_ai.usage.output_tokens": 21
+      },
+      "start": 1797470351.4192371,
+      "duration_s": 1.842
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "C06"
+      },
+      "start": 1797470357.7612786,
+      "duration_s": 1.604
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1797470357.7613018,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 145,
+        "gen_ai.usage.output_tokens": 18
+      },
+      "start": 1797470357.761416,
+      "duration_s": 1.604
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "C07"
+      },
+      "start": 1797470363.865922,
+      "duration_s": 1.383
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1797470363.865953,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 150,
+        "gen_ai.usage.output_tokens": 27
+      },
+      "start": 1797470363.8660424,
+      "duration_s": 1.383
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-probe-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-probe-v1",
+        "probe.item": "C08"
+      },
+      "start": 1797470369.7493808,
+      "duration_s": 1.819
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1797470369.749418,
+      "duration_s": 0.0
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.usage.input_tokens": 150,
+        "gen_ai.usage.output_tokens": 23
+      },
+      "start": 1797470369.7495208,
+      "duration_s": 1.819
+    }
+  ]
+}

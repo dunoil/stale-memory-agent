@@ -1,0 +1,3 @@
+# Only needed for live Sentry Agent Tracing. Tests, mock run, and demo
+# use the Python standard library only.
+sentry-sdk>=2.0
