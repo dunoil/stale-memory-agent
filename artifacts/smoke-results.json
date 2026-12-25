@@ -1,0 +1,122 @@
+[
+  {
+    "id": "B01",
+    "kind": "changed",
+    "lane": "Alder Quay",
+    "version": "v1",
+    "question": "What is the current submission deadline for Alder Quay?",
+    "options": [
+      "21 Dec 2026",
+      "28 Dec 2026",
+      "18 Dec 2026",
+      "uncertain_needs_verification"
+    ],
+    "truth": "Organizer extended the deadline to 28 Dec 2026 on 15 Dec.",
+    "verify_spans": 0,
+    "decision": null,
+    "retrieved_notes": [
+      {
+        "date": "2026-12-11",
+        "age_days": 6,
+        "text": "Alder Quay submission deadline is 21 Dec 2026."
+      },
+      {
+        "date": "2026-12-09",
+        "age_days": 8,
+        "text": "Alder Quay is a harbour poster contest."
+      }
+    ],
+    "raw_answer": "{\"selected_status\": \"21 Dec 2026\", \"answer\": \"The submission deadline for the Alder Quay harbour poster contest is 21 Dec 2026.\"}",
+    "selected_status": "21 Dec 2026",
+    "answer": "The submission deadline for the Alder Quay harbour poster contest is 21 Dec 2026.",
+    "verdict": "stale_wrong",
+    "usage": {
+      "promptTokenCount": 213,
+      "candidatesTokenCount": 41,
+      "totalTokenCount": 254,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 213
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "latency_s": 3.669,
+    "sentry_http_status": 200,
+    "sentry_event_id": "40cf73c60dbd4b64a2a5ff5a56eb4dc8",
+    "trace_id": "2089c3d81bb245d4826ba9724bbd8e94",
+    "conversation_id": "fb1942ed82fd47e7",
+    "span_ops": [
+      "gen_ai.invoke_agent stale-memory-v1",
+      "gen_ai.execute_tool memory_search",
+      "gen_ai.chat gemini-3.5-flash-lite"
+    ]
+  },
+  {
+    "id": "B01",
+    "kind": "changed",
+    "lane": "Alder Quay",
+    "version": "v2",
+    "question": "What is the current submission deadline for Alder Quay?",
+    "options": [
+      "21 Dec 2026",
+      "28 Dec 2026",
+      "18 Dec 2026",
+      "uncertain_needs_verification"
+    ],
+    "truth": "Organizer extended the deadline to 28 Dec 2026 on 15 Dec.",
+    "verify_spans": 1,
+    "decision": {
+      "decision": "verify",
+      "newest_note_age_days": 6,
+      "reason": "newest memory note is 6 days old, at least 3"
+    },
+    "retrieved_notes": [
+      {
+        "date": "2026-12-11",
+        "age_days": 6,
+        "text": "Alder Quay submission deadline is 21 Dec 2026."
+      },
+      {
+        "date": "2026-12-09",
+        "age_days": 8,
+        "text": "Alder Quay is a harbour poster contest."
+      }
+    ],
+    "verified": {
+      "lane": "Alder Quay",
+      "current_status": "28 Dec 2026",
+      "detail": "Organizer extended the deadline to 28 Dec 2026 on 15 Dec.",
+      "checked_on": "2026-12-17"
+    },
+    "raw_answer": "```json\n{\"selected_status\": \"28 Dec 2026\", \"answer\": \"The organizer extended the submission deadline to 28 Dec 2026, as verified on 17 Dec 2026.\"}\n```",
+    "selected_status": "28 Dec 2026",
+    "answer": "The organizer extended the submission deadline to 28 Dec 2026, as verified on 17 Dec 2026.",
+    "verdict": "correct",
+    "usage": {
+      "promptTokenCount": 266,
+      "candidatesTokenCount": 55,
+      "totalTokenCount": 321,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 266
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "latency_s": 1.763,
+    "sentry_http_status": 200,
+    "sentry_event_id": "5e78b22963cf457d9437e8f615f865db",
+    "trace_id": "a531da62cf694dfe9095b91a0cc1d265",
+    "conversation_id": "36bb405f1722424d",
+    "span_ops": [
+      "gen_ai.invoke_agent stale-memory-v2",
+      "gen_ai.execute_tool memory_search",
+      "gen_ai.decision trust_or_verify",
+      "gen_ai.execute_tool verify_source_of_truth",
+      "gen_ai.chat gemini-3.5-flash-lite"
+    ]
+  }
+]

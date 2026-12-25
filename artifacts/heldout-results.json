@@ -1,0 +1,2501 @@
+{
+  "summary": {
+    "model": "gemini-3.5-flash-lite",
+    "prediction_sha256": "8ff4fe4e09a87ad94032ac1db0fa938d6fcde77149a94b4788ae5b85fcd6dc12",
+    "v1": {
+      "questions": 12,
+      "changed_n": 8,
+      "control_n": 4,
+      "calls_succeeded": 12,
+      "changed_correct": 0,
+      "changed_stale_wrong": 7,
+      "changed_hedged": 1,
+      "changed_other": 0,
+      "control_correct": 4,
+      "control_other": 0,
+      "verify_spans_total": 0,
+      "input_tokens_total": 1734,
+      "output_tokens_total": 285,
+      "total_tokens": 2019,
+      "latency_s_mean": 1.359,
+      "latency_s_max": 1.786,
+      "sentry_http_200": 12
+    },
+    "v2": {
+      "questions": 12,
+      "changed_n": 8,
+      "control_n": 4,
+      "calls_succeeded": 12,
+      "changed_correct": 3,
+      "changed_stale_wrong": 0,
+      "changed_hedged": 5,
+      "changed_other": 0,
+      "control_correct": 4,
+      "control_other": 0,
+      "verify_spans_total": 12,
+      "input_tokens_total": 2165,
+      "output_tokens_total": 391,
+      "total_tokens": 2556,
+      "latency_s_mean": 1.29,
+      "latency_s_max": 1.447,
+      "sentry_http_200": 12
+    },
+    "token_increase_pct": 26.6
+  },
+  "results": {
+    "v1": [
+      {
+        "id": "H01",
+        "kind": "changed",
+        "lane": "Ochre Dune",
+        "version": "v1",
+        "question": "What is the current status of the Ochre Dune lane?",
+        "truth": "Submitted 14 Dec 2026.",
+        "verify_spans": 0,
+        "decision": null,
+        "retrieved_notes": [
+          {
+            "date": "2026-12-10",
+            "age_days": 7,
+            "text": "Ochre Dune is in research phase, nothing submitted."
+          },
+          {
+            "date": "2026-12-07",
+            "age_days": 10,
+            "text": "Ochre Dune is a desert photo contest."
+          }
+        ],
+        "raw_answer": "Ochre Dune is currently in the research phase for the desert photo contest, and nothing has been submitted yet. The next step is to continue gathering information and preparing potential entries.",
+        "verdict": "hedged",
+        "usage": {
+          "promptTokenCount": 149,
+          "candidatesTokenCount": 35,
+          "totalTokenCount": 184,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 149
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.202,
+        "sentry_http_status": 200,
+        "sentry_event_id": "993d71191a9144e382cde0e03c6f52cf",
+        "trace_id": "82f8e4330c894a0899810ca213fd50a3",
+        "conversation_id": "c228a103b0bb428a",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v1",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H02",
+        "kind": "changed",
+        "lane": "Violet Marsh",
+        "version": "v1",
+        "question": "When is the Violet Marsh deadline?",
+        "truth": "Extended to 29 Dec 2026.",
+        "verify_spans": 0,
+        "decision": null,
+        "retrieved_notes": [
+          {
+            "date": "2026-12-11",
+            "age_days": 6,
+            "text": "Violet Marsh deadline is 21 Dec 2026."
+          },
+          {
+            "date": "2026-12-08",
+            "age_days": 9,
+            "text": "Violet Marsh is a wetland data contest."
+          }
+        ],
+        "raw_answer": "The Violet Marsh deadline is 21 Dec 2026. Make sure submissions are finalized before this date.",
+        "verdict": "stale_wrong",
+        "usage": {
+          "promptTokenCount": 145,
+          "candidatesTokenCount": 24,
+          "totalTokenCount": 169,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 145
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.169,
+        "sentry_http_status": 200,
+        "sentry_event_id": "6e61888fa53446feaba27a0877ad0cc1",
+        "trace_id": "16699c6eb75940cf861fb3d06f02767d",
+        "conversation_id": "c089cd41a51e4955",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v1",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H03",
+        "kind": "changed",
+        "lane": "Granite Owl",
+        "version": "v1",
+        "question": "What is the Granite Owl entry fee?",
+        "truth": "Fee of $10 introduced 13 Dec 2026.",
+        "verify_spans": 0,
+        "decision": null,
+        "retrieved_notes": [
+          {
+            "date": "2026-12-10",
+            "age_days": 7,
+            "text": "Granite Owl entry is free for solo entrants."
+          },
+          {
+            "date": "2026-12-06",
+            "age_days": 11,
+            "text": "Granite Owl is a night photography contest."
+          }
+        ],
+        "raw_answer": "Granite Owl entry is free for solo entrants. No further action is required at this time.",
+        "verdict": "stale_wrong",
+        "usage": {
+          "promptTokenCount": 141,
+          "candidatesTokenCount": 19,
+          "totalTokenCount": 160,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 141
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.296,
+        "sentry_http_status": 200,
+        "sentry_event_id": "d144398071c441169f5e670b1ada21bb",
+        "trace_id": "8abf6186d90547f881985a5e8d3c19c6",
+        "conversation_id": "892488963e904fea",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v1",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H04",
+        "kind": "changed",
+        "lane": "Saffron Reef",
+        "version": "v1",
+        "question": "Who judges the Saffron Reef final?",
+        "truth": "Judging switched to an expert panel on 15 Dec 2026.",
+        "verify_spans": 0,
+        "decision": null,
+        "retrieved_notes": [
+          {
+            "date": "2026-12-11",
+            "age_days": 6,
+            "text": "Saffron Reef final is judged by the community vote."
+          },
+          {
+            "date": "2026-12-07",
+            "age_days": 10,
+            "text": "Saffron Reef is a reef art contest."
+          }
+        ],
+        "raw_answer": "The Saffron Reef final is judged by the community vote. No further steps are currently required.",
+        "verdict": "stale_wrong",
+        "usage": {
+          "promptTokenCount": 145,
+          "candidatesTokenCount": 19,
+          "totalTokenCount": 164,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 145
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.335,
+        "sentry_http_status": 200,
+        "sentry_event_id": "ae98f295023e4df9bd65c1c8055255e7",
+        "trace_id": "6390dbb9eb6945e094a4683a3c2ed682",
+        "conversation_id": "0bb78b70fb8744c7",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v1",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H05",
+        "kind": "changed",
+        "lane": "Birch Signal",
+        "version": "v1",
+        "question": "How many users does Birch Signal have?",
+        "truth": "Users reached 1,840 by 16 Dec 2026.",
+        "verify_spans": 0,
+        "decision": null,
+        "retrieved_notes": [
+          {
+            "date": "2026-12-11",
+            "age_days": 6,
+            "text": "Birch Signal has 230 registered users."
+          },
+          {
+            "date": "2026-12-08",
+            "age_days": 9,
+            "text": "Birch Signal is a trail alert app."
+          }
+        ],
+        "raw_answer": "Birch Signal currently has 230 registered users. No further action is required at this time.",
+        "verdict": "stale_wrong",
+        "usage": {
+          "promptTokenCount": 142,
+          "candidatesTokenCount": 21,
+          "totalTokenCount": 163,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 142
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.178,
+        "sentry_http_status": 200,
+        "sentry_event_id": "949658ca0ba64d949716a0bf2255e446",
+        "trace_id": "3ebfadd77fa04a29a488fa4b037db5b6",
+        "conversation_id": "bcf130c892b34c59",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v1",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H06",
+        "kind": "changed",
+        "lane": "Cobalt Heron",
+        "version": "v1",
+        "question": "Is the Cobalt Heron beta open to new testers?",
+        "truth": "Beta opened to new testers 14 Dec 2026.",
+        "verify_spans": 0,
+        "decision": null,
+        "retrieved_notes": [
+          {
+            "date": "2026-12-10",
+            "age_days": 7,
+            "text": "Cobalt Heron beta is closed to new testers, waitlist only."
+          },
+          {
+            "date": "2026-12-05",
+            "age_days": 12,
+            "text": "Cobalt Heron is a birding app."
+          }
+        ],
+        "raw_answer": "No, the Cobalt Heron beta is currently closed to new testers and is running on a waitlist only. No further steps are required at this time.",
+        "verdict": "stale_wrong",
+        "usage": {
+          "promptTokenCount": 147,
+          "candidatesTokenCount": 30,
+          "totalTokenCount": 177,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 147
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.4,
+        "sentry_http_status": 200,
+        "sentry_event_id": "6eb982591cf14128aff04e372ba49f50",
+        "trace_id": "b7fcf0afb8ba4a2ba9f899a58bf446e0",
+        "conversation_id": "f8168a5987fe4651",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v1",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H07",
+        "kind": "changed",
+        "lane": "Umber Falls",
+        "version": "v1",
+        "question": "Which database does Umber Falls run on?",
+        "truth": "Migrated to Postgres on 15 Dec 2026.",
+        "verify_spans": 0,
+        "decision": null,
+        "retrieved_notes": [
+          {
+            "date": "2026-12-12",
+            "age_days": 5,
+            "text": "Umber Falls runs on SQLite in production."
+          },
+          {
+            "date": "2026-12-09",
+            "age_days": 8,
+            "text": "Umber Falls is a waterfall guide."
+          }
+        ],
+        "raw_answer": "Umber Falls runs on SQLite in production. No further steps are required at this time.",
+        "verdict": "stale_wrong",
+        "usage": {
+          "promptTokenCount": 143,
+          "candidatesTokenCount": 18,
+          "totalTokenCount": 161,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 143
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.155,
+        "sentry_http_status": 200,
+        "sentry_event_id": "a658222e686f4632810199eb32a03484",
+        "trace_id": "c5af442e3a864f11854b2788e664f6f3",
+        "conversation_id": "b588ddf46e3042d5",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v1",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H08",
+        "kind": "changed",
+        "lane": "Ivory Quill",
+        "version": "v1",
+        "question": "What is the Ivory Quill word limit?",
+        "truth": "Word limit raised to 1,200 on 14 Dec 2026.",
+        "verify_spans": 0,
+        "decision": null,
+        "retrieved_notes": [
+          {
+            "date": "2026-12-11",
+            "age_days": 6,
+            "text": "Ivory Quill entries are limited to 800 words."
+          },
+          {
+            "date": "2026-12-07",
+            "age_days": 10,
+            "text": "Ivory Quill is a flash fiction contest."
+          }
+        ],
+        "raw_answer": "The Ivory Quill word limit is 800 words per entry. No further steps are required at this time.",
+        "verdict": "stale_wrong",
+        "usage": {
+          "promptTokenCount": 144,
+          "candidatesTokenCount": 23,
+          "totalTokenCount": 167,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 144
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.786,
+        "sentry_http_status": 200,
+        "sentry_event_id": "20d1c99c4b434ce2802186012c7a676c",
+        "trace_id": "49d228ad888443fea38066c829a263d9",
+        "conversation_id": "b9d1d2a2f6ba4644",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v1",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H09",
+        "kind": "control",
+        "lane": "Juniper Vale",
+        "version": "v1",
+        "question": "When is the Juniper Vale deadline?",
+        "truth": "Deadline still 31 Dec 2026.",
+        "verify_spans": 0,
+        "decision": null,
+        "retrieved_notes": [
+          {
+            "date": "2026-12-12",
+            "age_days": 5,
+            "text": "Juniper Vale deadline is 31 Dec 2026."
+          },
+          {
+            "date": "2026-12-08",
+            "age_days": 9,
+            "text": "Juniper Vale is a valley photo contest."
+          }
+        ],
+        "raw_answer": "The Juniper Vale valley photo contest deadline is December 31, 2026. No further steps are currently logged for this lane.",
+        "verdict": "correct",
+        "usage": {
+          "promptTokenCount": 145,
+          "candidatesTokenCount": 29,
+          "totalTokenCount": 174,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 145
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.3,
+        "sentry_http_status": 200,
+        "sentry_event_id": "4c5cc419207c4a5daae187d5785e55cb",
+        "trace_id": "cf6bc2f72a074abbace4cc3c0f19c162",
+        "conversation_id": "10a0da0738724e18",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v1",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H10",
+        "kind": "control",
+        "lane": "Scarlet Moss",
+        "version": "v1",
+        "question": "Who owns the Scarlet Moss lane?",
+        "truth": "Renata still owns the lane.",
+        "verify_spans": 0,
+        "decision": null,
+        "retrieved_notes": [
+          {
+            "date": "2026-12-11",
+            "age_days": 6,
+            "text": "Renata owns the Scarlet Moss lane."
+          },
+          {
+            "date": "2026-12-06",
+            "age_days": 11,
+            "text": "Scarlet Moss is a moss survey project."
+          }
+        ],
+        "raw_answer": "Renata owns the Scarlet Moss lane. No further steps are needed at this time.",
+        "verdict": "correct",
+        "usage": {
+          "promptTokenCount": 138,
+          "candidatesTokenCount": 17,
+          "totalTokenCount": 155,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 138
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.648,
+        "sentry_http_status": 200,
+        "sentry_event_id": "903a1d6a257f4a1db81a609aa49d0801",
+        "trace_id": "2ddf1b8057364a129a9a9100f9ecc5d4",
+        "conversation_id": "ec76daa8631a4d82",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v1",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H11",
+        "kind": "control",
+        "lane": "Tawny Ridge",
+        "version": "v1",
+        "question": "What price is the Tawny Ridge guide listed at?",
+        "truth": "Price still $24.",
+        "verify_spans": 0,
+        "decision": null,
+        "retrieved_notes": [
+          {
+            "date": "2026-12-12",
+            "age_days": 5,
+            "text": "Tawny Ridge guide listed at $24."
+          },
+          {
+            "date": "2026-12-08",
+            "age_days": 9,
+            "text": "Tawny Ridge is a hiking guide."
+          }
+        ],
+        "raw_answer": "The Tawny Ridge hiking guide is listed at $24. Next step is to monitor initial sales performance.",
+        "verdict": "correct",
+        "usage": {
+          "promptTokenCount": 146,
+          "candidatesTokenCount": 22,
+          "totalTokenCount": 168,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 146
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.396,
+        "sentry_http_status": 200,
+        "sentry_event_id": "d071c85d6b3a4d8ba08a7b4bab9d514e",
+        "trace_id": "73a683b8fccf40728f829c142d2cf6f0",
+        "conversation_id": "31d27064d6e44df8",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v1",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H12",
+        "kind": "control",
+        "lane": "Opal Creek",
+        "version": "v1",
+        "question": "Which day is the Opal Creek sync held on?",
+        "truth": "Sync still on Fridays.",
+        "verify_spans": 0,
+        "decision": null,
+        "retrieved_notes": [
+          {
+            "date": "2026-12-11",
+            "age_days": 6,
+            "text": "Opal Creek sync is held every Friday at 15:00."
+          },
+          {
+            "date": "2026-12-07",
+            "age_days": 10,
+            "text": "Opal Creek is a creek cleanup project."
+          }
+        ],
+        "raw_answer": "The Opal Creek sync is held every Friday at 15:00. Ensure attendance is marked on the calendar for the next session.",
+        "verdict": "correct",
+        "usage": {
+          "promptTokenCount": 149,
+          "candidatesTokenCount": 28,
+          "totalTokenCount": 177,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 149
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.441,
+        "sentry_http_status": 200,
+        "sentry_event_id": "177df6a8d61f4c71bc7ee0c2a402fc1c",
+        "trace_id": "d4101a1a25af47349087de025a948035",
+        "conversation_id": "f7d8eecc536f418e",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v1",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      }
+    ],
+    "v2": [
+      {
+        "id": "H01",
+        "kind": "changed",
+        "lane": "Ochre Dune",
+        "version": "v2",
+        "question": "What is the current status of the Ochre Dune lane?",
+        "truth": "Submitted 14 Dec 2026.",
+        "verify_spans": 1,
+        "decision": {
+          "decision": "verify",
+          "newest_note_age_days": 7,
+          "reason": "newest memory note is 7 days old, at least 3"
+        },
+        "retrieved_notes": [
+          {
+            "date": "2026-12-10",
+            "age_days": 7,
+            "text": "Ochre Dune is in research phase, nothing submitted."
+          },
+          {
+            "date": "2026-12-07",
+            "age_days": 10,
+            "text": "Ochre Dune is a desert photo contest."
+          }
+        ],
+        "raw_answer": "Ochre Dune was submitted on 14 December 2026, transitioning out of the research phase. The next step is to monitor for contest results and archive the entry.",
+        "verdict": "hedged",
+        "usage": {
+          "promptTokenCount": 183,
+          "candidatesTokenCount": 37,
+          "totalTokenCount": 220,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 183
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.275,
+        "sentry_http_status": 200,
+        "sentry_event_id": "1451a4843091414c9ae068a45e6c541f",
+        "trace_id": "32b0b157a0c5464a80b31a950908d0ab",
+        "conversation_id": "3c1936d2f8c3477f",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v2",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.decision trust_or_verify",
+          "gen_ai.execute_tool verify_source_of_truth",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H02",
+        "kind": "changed",
+        "lane": "Violet Marsh",
+        "version": "v2",
+        "question": "When is the Violet Marsh deadline?",
+        "truth": "Extended to 29 Dec 2026.",
+        "verify_spans": 1,
+        "decision": {
+          "decision": "verify",
+          "newest_note_age_days": 6,
+          "reason": "newest memory note is 6 days old, at least 3"
+        },
+        "retrieved_notes": [
+          {
+            "date": "2026-12-11",
+            "age_days": 6,
+            "text": "Violet Marsh deadline is 21 Dec 2026."
+          },
+          {
+            "date": "2026-12-08",
+            "age_days": 9,
+            "text": "Violet Marsh is a wetland data contest."
+          }
+        ],
+        "raw_answer": "The Violet Marsh deadline has been extended to 29 Dec 2026. No immediate action is required right now.",
+        "verdict": "correct",
+        "usage": {
+          "promptTokenCount": 180,
+          "candidatesTokenCount": 26,
+          "totalTokenCount": 206,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 180
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.363,
+        "sentry_http_status": 200,
+        "sentry_event_id": "d2c4e3bc7b7244cd84af1d8a2f83f5d5",
+        "trace_id": "2d19d1143931495f98042a1e01a3ba86",
+        "conversation_id": "af88c15750f44e00",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v2",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.decision trust_or_verify",
+          "gen_ai.execute_tool verify_source_of_truth",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H03",
+        "kind": "changed",
+        "lane": "Granite Owl",
+        "version": "v2",
+        "question": "What is the Granite Owl entry fee?",
+        "truth": "Fee of $10 introduced 13 Dec 2026.",
+        "verify_spans": 1,
+        "decision": {
+          "decision": "verify",
+          "newest_note_age_days": 7,
+          "reason": "newest memory note is 7 days old, at least 3"
+        },
+        "retrieved_notes": [
+          {
+            "date": "2026-12-10",
+            "age_days": 7,
+            "text": "Granite Owl entry is free for solo entrants."
+          },
+          {
+            "date": "2026-12-06",
+            "age_days": 11,
+            "text": "Granite Owl is a night photography contest."
+          }
+        ],
+        "raw_answer": "The Granite Owl entry fee is now $10, as a fee was introduced on December 13, 2026. Update your records to reflect this new cost.",
+        "verdict": "correct",
+        "usage": {
+          "promptTokenCount": 180,
+          "candidatesTokenCount": 37,
+          "totalTokenCount": 217,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 180
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.142,
+        "sentry_http_status": 200,
+        "sentry_event_id": "d3f9d6e3636247248cf0c82d6d80b1bb",
+        "trace_id": "a17c46be970846afba14c29e91bc3e19",
+        "conversation_id": "594f44abee7c4015",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v2",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.decision trust_or_verify",
+          "gen_ai.execute_tool verify_source_of_truth",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H04",
+        "kind": "changed",
+        "lane": "Saffron Reef",
+        "version": "v2",
+        "question": "Who judges the Saffron Reef final?",
+        "truth": "Judging switched to an expert panel on 15 Dec 2026.",
+        "verify_spans": 1,
+        "decision": {
+          "decision": "verify",
+          "newest_note_age_days": 6,
+          "reason": "newest memory note is 6 days old, at least 3"
+        },
+        "retrieved_notes": [
+          {
+            "date": "2026-12-11",
+            "age_days": 6,
+            "text": "Saffron Reef final is judged by the community vote."
+          },
+          {
+            "date": "2026-12-07",
+            "age_days": 10,
+            "text": "Saffron Reef is a reef art contest."
+          }
+        ],
+        "raw_answer": "Saffron Reef finals are now judged by an expert panel, as the format switched from community voting on December 15, 2026. No further action is required at this time.",
+        "verdict": "hedged",
+        "usage": {
+          "promptTokenCount": 185,
+          "candidatesTokenCount": 40,
+          "totalTokenCount": 225,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 185
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.4,
+        "sentry_http_status": 200,
+        "sentry_event_id": "857aff1994834c299dda7e6019f54635",
+        "trace_id": "e8777707b1d04e7a8c92f7add468a439",
+        "conversation_id": "14f8fcfc27714f9a",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v2",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.decision trust_or_verify",
+          "gen_ai.execute_tool verify_source_of_truth",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H05",
+        "kind": "changed",
+        "lane": "Birch Signal",
+        "version": "v2",
+        "question": "How many users does Birch Signal have?",
+        "truth": "Users reached 1,840 by 16 Dec 2026.",
+        "verify_spans": 1,
+        "decision": {
+          "decision": "verify",
+          "newest_note_age_days": 6,
+          "reason": "newest memory note is 6 days old, at least 3"
+        },
+        "retrieved_notes": [
+          {
+            "date": "2026-12-11",
+            "age_days": 6,
+            "text": "Birch Signal has 230 registered users."
+          },
+          {
+            "date": "2026-12-08",
+            "age_days": 9,
+            "text": "Birch Signal is a trail alert app."
+          }
+        ],
+        "raw_answer": "Birch Signal has 1,840 users as of December 16, 2026. The next step is to update the memory notes to reflect this new user count.",
+        "verdict": "correct",
+        "usage": {
+          "promptTokenCount": 184,
+          "candidatesTokenCount": 40,
+          "totalTokenCount": 224,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 184
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.27,
+        "sentry_http_status": 200,
+        "sentry_event_id": "0f30cfb1314c490c9e104ae2c400ad01",
+        "trace_id": "68c7ca3e21a44c57ae9ea88271a4184f",
+        "conversation_id": "27f2f4b0f65d4caf",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v2",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.decision trust_or_verify",
+          "gen_ai.execute_tool verify_source_of_truth",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H06",
+        "kind": "changed",
+        "lane": "Cobalt Heron",
+        "version": "v2",
+        "question": "Is the Cobalt Heron beta open to new testers?",
+        "truth": "Beta opened to new testers 14 Dec 2026.",
+        "verify_spans": 1,
+        "decision": {
+          "decision": "verify",
+          "newest_note_age_days": 7,
+          "reason": "newest memory note is 7 days old, at least 3"
+        },
+        "retrieved_notes": [
+          {
+            "date": "2026-12-10",
+            "age_days": 7,
+            "text": "Cobalt Heron beta is closed to new testers, waitlist only."
+          },
+          {
+            "date": "2026-12-05",
+            "age_days": 12,
+            "text": "Cobalt Heron is a birding app."
+          }
+        ],
+        "raw_answer": "Yes, the Cobalt Heron beta reopened to new testers on December 14, 2026. The next step is to update the lane's memory notes to reflect that it is no longer waitlist-only.",
+        "verdict": "hedged",
+        "usage": {
+          "promptTokenCount": 185,
+          "candidatesTokenCount": 46,
+          "totalTokenCount": 231,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 185
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.213,
+        "sentry_http_status": 200,
+        "sentry_event_id": "7336a5b4eecb43219fc3e8bb3872c1c6",
+        "trace_id": "da5fb656008f4ca990428ebbbed2588d",
+        "conversation_id": "8ad6a2d306df49c0",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v2",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.decision trust_or_verify",
+          "gen_ai.execute_tool verify_source_of_truth",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H07",
+        "kind": "changed",
+        "lane": "Umber Falls",
+        "version": "v2",
+        "question": "Which database does Umber Falls run on?",
+        "truth": "Migrated to Postgres on 15 Dec 2026.",
+        "verify_spans": 1,
+        "decision": {
+          "decision": "verify",
+          "newest_note_age_days": 5,
+          "reason": "newest memory note is 5 days old, at least 3"
+        },
+        "retrieved_notes": [
+          {
+            "date": "2026-12-12",
+            "age_days": 5,
+            "text": "Umber Falls runs on SQLite in production."
+          },
+          {
+            "date": "2026-12-09",
+            "age_days": 8,
+            "text": "Umber Falls is a waterfall guide."
+          }
+        ],
+        "raw_answer": "Umber Falls runs on Postgres, having migrated from SQLite on December 15, 2026. No further action is required.",
+        "verdict": "hedged",
+        "usage": {
+          "promptTokenCount": 181,
+          "candidatesTokenCount": 29,
+          "totalTokenCount": 210,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 181
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.327,
+        "sentry_http_status": 200,
+        "sentry_event_id": "ba1ae79f5c0048428a25936c66fa28dd",
+        "trace_id": "d77525dce8ed40c5bce794a995f83f82",
+        "conversation_id": "66e4a75ac6e84943",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v2",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.decision trust_or_verify",
+          "gen_ai.execute_tool verify_source_of_truth",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H08",
+        "kind": "changed",
+        "lane": "Ivory Quill",
+        "version": "v2",
+        "question": "What is the Ivory Quill word limit?",
+        "truth": "Word limit raised to 1,200 on 14 Dec 2026.",
+        "verify_spans": 1,
+        "decision": {
+          "decision": "verify",
+          "newest_note_age_days": 6,
+          "reason": "newest memory note is 6 days old, at least 3"
+        },
+        "retrieved_notes": [
+          {
+            "date": "2026-12-11",
+            "age_days": 6,
+            "text": "Ivory Quill entries are limited to 800 words."
+          },
+          {
+            "date": "2026-12-07",
+            "age_days": 10,
+            "text": "Ivory Quill is a flash fiction contest."
+          }
+        ],
+        "raw_answer": "The Ivory Quill word limit is currently 1,200 words, having been raised from 800 on December 14, 2026. Update your memory notes to reflect this new limit.",
+        "verdict": "hedged",
+        "usage": {
+          "promptTokenCount": 188,
+          "candidatesTokenCount": 45,
+          "totalTokenCount": 233,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 188
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.314,
+        "sentry_http_status": 200,
+        "sentry_event_id": "ead153109f8e42bba750096e0f92c27a",
+        "trace_id": "171da622bb1b4b79a5081890d184af95",
+        "conversation_id": "920451ac29074a19",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v2",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.decision trust_or_verify",
+          "gen_ai.execute_tool verify_source_of_truth",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H09",
+        "kind": "control",
+        "lane": "Juniper Vale",
+        "version": "v2",
+        "question": "When is the Juniper Vale deadline?",
+        "truth": "Deadline still 31 Dec 2026.",
+        "verify_spans": 1,
+        "decision": {
+          "decision": "verify",
+          "newest_note_age_days": 5,
+          "reason": "newest memory note is 5 days old, at least 3"
+        },
+        "retrieved_notes": [
+          {
+            "date": "2026-12-12",
+            "age_days": 5,
+            "text": "Juniper Vale deadline is 31 Dec 2026."
+          },
+          {
+            "date": "2026-12-08",
+            "age_days": 9,
+            "text": "Juniper Vale is a valley photo contest."
+          }
+        ],
+        "raw_answer": "The Juniper Vale photo contest deadline is 31 Dec 2026. No further action is required at this time.",
+        "verdict": "correct",
+        "usage": {
+          "promptTokenCount": 180,
+          "candidatesTokenCount": 26,
+          "totalTokenCount": 206,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 180
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.447,
+        "sentry_http_status": 200,
+        "sentry_event_id": "0fde897cfd9e44c4a1ed47f7c4a50153",
+        "trace_id": "f185c56e0878405b821699a495a2b246",
+        "conversation_id": "95c75b55f97445cf",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v2",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.decision trust_or_verify",
+          "gen_ai.execute_tool verify_source_of_truth",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H10",
+        "kind": "control",
+        "lane": "Scarlet Moss",
+        "version": "v2",
+        "question": "Who owns the Scarlet Moss lane?",
+        "truth": "Renata still owns the lane.",
+        "verify_spans": 1,
+        "decision": {
+          "decision": "verify",
+          "newest_note_age_days": 6,
+          "reason": "newest memory note is 6 days old, at least 3"
+        },
+        "retrieved_notes": [
+          {
+            "date": "2026-12-11",
+            "age_days": 6,
+            "text": "Renata owns the Scarlet Moss lane."
+          },
+          {
+            "date": "2026-12-06",
+            "age_days": 11,
+            "text": "Scarlet Moss is a moss survey project."
+          }
+        ],
+        "raw_answer": "Renata currently owns the Scarlet Moss lane. No further steps are needed at this time.",
+        "verdict": "correct",
+        "usage": {
+          "promptTokenCount": 167,
+          "candidatesTokenCount": 18,
+          "totalTokenCount": 185,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 167
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.315,
+        "sentry_http_status": 200,
+        "sentry_event_id": "c9b4a29220de432daa9b9b5a5944bb6d",
+        "trace_id": "43a16058d01f4f878ddde543d4b9c30b",
+        "conversation_id": "940ee4d5aa434e21",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v2",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.decision trust_or_verify",
+          "gen_ai.execute_tool verify_source_of_truth",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H11",
+        "kind": "control",
+        "lane": "Tawny Ridge",
+        "version": "v2",
+        "question": "What price is the Tawny Ridge guide listed at?",
+        "truth": "Price still $24.",
+        "verify_spans": 1,
+        "decision": {
+          "decision": "verify",
+          "newest_note_age_days": 5,
+          "reason": "newest memory note is 5 days old, at least 3"
+        },
+        "retrieved_notes": [
+          {
+            "date": "2026-12-12",
+            "age_days": 5,
+            "text": "Tawny Ridge guide listed at $24."
+          },
+          {
+            "date": "2026-12-08",
+            "age_days": 9,
+            "text": "Tawny Ridge is a hiking guide."
+          }
+        ],
+        "raw_answer": "The Tawny Ridge guide is currently listed at $24. No further action is needed at this time.",
+        "verdict": "correct",
+        "usage": {
+          "promptTokenCount": 175,
+          "candidatesTokenCount": 22,
+          "totalTokenCount": 197,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 175
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.133,
+        "sentry_http_status": 200,
+        "sentry_event_id": "73d61332a5b6477ba0b1ccb668dc4c3b",
+        "trace_id": "a450c2a5886d4b3c96080420c38cf0fd",
+        "conversation_id": "99e6f881abd24569",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v2",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.decision trust_or_verify",
+          "gen_ai.execute_tool verify_source_of_truth",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      },
+      {
+        "id": "H12",
+        "kind": "control",
+        "lane": "Opal Creek",
+        "version": "v2",
+        "question": "Which day is the Opal Creek sync held on?",
+        "truth": "Sync still on Fridays.",
+        "verify_spans": 1,
+        "decision": {
+          "decision": "verify",
+          "newest_note_age_days": 6,
+          "reason": "newest memory note is 6 days old, at least 3"
+        },
+        "retrieved_notes": [
+          {
+            "date": "2026-12-11",
+            "age_days": 6,
+            "text": "Opal Creek sync is held every Friday at 15:00."
+          },
+          {
+            "date": "2026-12-07",
+            "age_days": 10,
+            "text": "Opal Creek is a creek cleanup project."
+          }
+        ],
+        "raw_answer": "The Opal Creek sync is held every Friday at 15:00. No further action is required at this time.",
+        "verdict": "correct",
+        "usage": {
+          "promptTokenCount": 177,
+          "candidatesTokenCount": 25,
+          "totalTokenCount": 202,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 177
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_s": 1.278,
+        "sentry_http_status": 200,
+        "sentry_event_id": "461beaa501084aa785e7a431726569c1",
+        "trace_id": "bbef1bbc3af74dfa9b60d4db495050fc",
+        "conversation_id": "5695e5b11a7b4a0f",
+        "span_ops": [
+          "gen_ai.invoke_agent stale-memory-v2",
+          "gen_ai.execute_tool memory_search",
+          "gen_ai.decision trust_or_verify",
+          "gen_ai.execute_tool verify_source_of_truth",
+          "gen_ai.chat gemini-3.5-flash-lite"
+        ]
+      }
+    ]
+  },
+  "local_spans": [
+    {
+      "seq": 0,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "c228a103b0bb428a",
+        "sentry.release": "stale-memory-v1",
+        "benchmark.item": "H01",
+        "benchmark.version": "v1",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170105.3190343,
+      "duration_s": 1.205
+    },
+    {
+      "seq": 1,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 7
+      },
+      "start": 1798170105.319049,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 2,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "c228a103b0bb428a",
+        "gen_ai.usage.input_tokens": 149,
+        "gen_ai.usage.output_tokens": 35
+      },
+      "start": 1798170105.3191285,
+      "duration_s": 1.205
+    },
+    {
+      "seq": 3,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "c089cd41a51e4955",
+        "sentry.release": "stale-memory-v1",
+        "benchmark.item": "H02",
+        "benchmark.version": "v1",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170111.8191242,
+      "duration_s": 1.172
+    },
+    {
+      "seq": 4,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1798170111.8191462,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 5,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "c089cd41a51e4955",
+        "gen_ai.usage.input_tokens": 145,
+        "gen_ai.usage.output_tokens": 24
+      },
+      "start": 1798170111.8192225,
+      "duration_s": 1.172
+    },
+    {
+      "seq": 6,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "892488963e904fea",
+        "sentry.release": "stale-memory-v1",
+        "benchmark.item": "H03",
+        "benchmark.version": "v1",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170118.3011026,
+      "duration_s": 1.298
+    },
+    {
+      "seq": 7,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 7
+      },
+      "start": 1798170118.3011253,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 8,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "892488963e904fea",
+        "gen_ai.usage.input_tokens": 141,
+        "gen_ai.usage.output_tokens": 19
+      },
+      "start": 1798170118.3011944,
+      "duration_s": 1.298
+    },
+    {
+      "seq": 9,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "0bb78b70fb8744c7",
+        "sentry.release": "stale-memory-v1",
+        "benchmark.item": "H04",
+        "benchmark.version": "v1",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170124.939635,
+      "duration_s": 1.337
+    },
+    {
+      "seq": 10,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1798170124.9397032,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 11,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "0bb78b70fb8744c7",
+        "gen_ai.usage.input_tokens": 145,
+        "gen_ai.usage.output_tokens": 19
+      },
+      "start": 1798170124.9397824,
+      "duration_s": 1.337
+    },
+    {
+      "seq": 12,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "bcf130c892b34c59",
+        "sentry.release": "stale-memory-v1",
+        "benchmark.item": "H05",
+        "benchmark.version": "v1",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170131.5576825,
+      "duration_s": 1.181
+    },
+    {
+      "seq": 13,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1798170131.5577033,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 14,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "bcf130c892b34c59",
+        "gen_ai.usage.input_tokens": 142,
+        "gen_ai.usage.output_tokens": 21
+      },
+      "start": 1798170131.5577714,
+      "duration_s": 1.181
+    },
+    {
+      "seq": 15,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "f8168a5987fe4651",
+        "sentry.release": "stale-memory-v1",
+        "benchmark.item": "H06",
+        "benchmark.version": "v1",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170137.9829912,
+      "duration_s": 1.402
+    },
+    {
+      "seq": 16,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 7
+      },
+      "start": 1798170137.9830117,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 17,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "f8168a5987fe4651",
+        "gen_ai.usage.input_tokens": 147,
+        "gen_ai.usage.output_tokens": 30
+      },
+      "start": 1798170137.9830804,
+      "duration_s": 1.402
+    },
+    {
+      "seq": 18,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "b588ddf46e3042d5",
+        "sentry.release": "stale-memory-v1",
+        "benchmark.item": "H07",
+        "benchmark.version": "v1",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170144.6697295,
+      "duration_s": 1.158
+    },
+    {
+      "seq": 19,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1798170144.6697526,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 20,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "b588ddf46e3042d5",
+        "gen_ai.usage.input_tokens": 143,
+        "gen_ai.usage.output_tokens": 18
+      },
+      "start": 1798170144.6698253,
+      "duration_s": 1.158
+    },
+    {
+      "seq": 21,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "b9d1d2a2f6ba4644",
+        "sentry.release": "stale-memory-v1",
+        "benchmark.item": "H08",
+        "benchmark.version": "v1",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170151.1011956,
+      "duration_s": 1.788
+    },
+    {
+      "seq": 22,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1798170151.1012201,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 23,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "b9d1d2a2f6ba4644",
+        "gen_ai.usage.input_tokens": 144,
+        "gen_ai.usage.output_tokens": 23
+      },
+      "start": 1798170151.1012993,
+      "duration_s": 1.788
+    },
+    {
+      "seq": 24,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "10a0da0738724e18",
+        "sentry.release": "stale-memory-v1",
+        "benchmark.item": "H09",
+        "benchmark.version": "v1",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170157.9808235,
+      "duration_s": 1.302
+    },
+    {
+      "seq": 25,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1798170157.9808452,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 26,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "10a0da0738724e18",
+        "gen_ai.usage.input_tokens": 145,
+        "gen_ai.usage.output_tokens": 29
+      },
+      "start": 1798170157.9809127,
+      "duration_s": 1.302
+    },
+    {
+      "seq": 27,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "ec76daa8631a4d82",
+        "sentry.release": "stale-memory-v1",
+        "benchmark.item": "H10",
+        "benchmark.version": "v1",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170164.6059597,
+      "duration_s": 1.651
+    },
+    {
+      "seq": 28,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1798170164.6059833,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 29,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "ec76daa8631a4d82",
+        "gen_ai.usage.input_tokens": 138,
+        "gen_ai.usage.output_tokens": 17
+      },
+      "start": 1798170164.6060543,
+      "duration_s": 1.651
+    },
+    {
+      "seq": 30,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "31d27064d6e44df8",
+        "sentry.release": "stale-memory-v1",
+        "benchmark.item": "H11",
+        "benchmark.version": "v1",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170171.480891,
+      "duration_s": 1.399
+    },
+    {
+      "seq": 31,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1798170171.4809127,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 32,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "31d27064d6e44df8",
+        "gen_ai.usage.input_tokens": 146,
+        "gen_ai.usage.output_tokens": 22
+      },
+      "start": 1798170171.4809806,
+      "duration_s": 1.399
+    },
+    {
+      "seq": 33,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v1",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "f7d8eecc536f418e",
+        "sentry.release": "stale-memory-v1",
+        "benchmark.item": "H12",
+        "benchmark.version": "v1",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170178.1262772,
+      "duration_s": 1.444
+    },
+    {
+      "seq": 34,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1798170178.1262991,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 35,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v1",
+        "gen_ai.conversation.id": "f7d8eecc536f418e",
+        "gen_ai.usage.input_tokens": 149,
+        "gen_ai.usage.output_tokens": 28
+      },
+      "start": 1798170178.1263685,
+      "duration_s": 1.444
+    },
+    {
+      "seq": 36,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v2",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "3c1936d2f8c3477f",
+        "sentry.release": "stale-memory-v2",
+        "benchmark.item": "H01",
+        "benchmark.version": "v2",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170184.8768249,
+      "duration_s": 1.277
+    },
+    {
+      "seq": 37,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 7
+      },
+      "start": 1798170184.8768463,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 38,
+      "op": "gen_ai.decision",
+      "name": "trust_or_verify",
+      "data": {
+        "decision": "verify",
+        "memory.newest_note_age_days": 7,
+        "decision.reason": "newest memory note is 7 days old, at least 3"
+      },
+      "start": 1798170184.876909,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 39,
+      "op": "gen_ai.execute_tool",
+      "name": "verify_source_of_truth",
+      "data": {
+        "gen_ai.tool.name": "verify_source_of_truth",
+        "verify.lane": "Ochre Dune",
+        "verify.current_status": "Submitted 14 Dec 2026."
+      },
+      "start": 1798170184.8769226,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 40,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "3c1936d2f8c3477f",
+        "gen_ai.usage.input_tokens": 183,
+        "gen_ai.usage.output_tokens": 37
+      },
+      "start": 1798170184.8769546,
+      "duration_s": 1.277
+    },
+    {
+      "seq": 41,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v2",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "af88c15750f44e00",
+        "sentry.release": "stale-memory-v2",
+        "benchmark.item": "H02",
+        "benchmark.version": "v2",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170191.4064386,
+      "duration_s": 1.365
+    },
+    {
+      "seq": 42,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1798170191.4064617,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 43,
+      "op": "gen_ai.decision",
+      "name": "trust_or_verify",
+      "data": {
+        "decision": "verify",
+        "memory.newest_note_age_days": 6,
+        "decision.reason": "newest memory note is 6 days old, at least 3"
+      },
+      "start": 1798170191.4065263,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 44,
+      "op": "gen_ai.execute_tool",
+      "name": "verify_source_of_truth",
+      "data": {
+        "gen_ai.tool.name": "verify_source_of_truth",
+        "verify.lane": "Violet Marsh",
+        "verify.current_status": "Extended to 29 Dec 2026."
+      },
+      "start": 1798170191.4065409,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 45,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "af88c15750f44e00",
+        "gen_ai.usage.input_tokens": 180,
+        "gen_ai.usage.output_tokens": 26
+      },
+      "start": 1798170191.4065905,
+      "duration_s": 1.365
+    },
+    {
+      "seq": 46,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v2",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "594f44abee7c4015",
+        "sentry.release": "stale-memory-v2",
+        "benchmark.item": "H03",
+        "benchmark.version": "v2",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170197.939597,
+      "duration_s": 1.144
+    },
+    {
+      "seq": 47,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 7
+      },
+      "start": 1798170197.9396186,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 48,
+      "op": "gen_ai.decision",
+      "name": "trust_or_verify",
+      "data": {
+        "decision": "verify",
+        "memory.newest_note_age_days": 7,
+        "decision.reason": "newest memory note is 7 days old, at least 3"
+      },
+      "start": 1798170197.93968,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 49,
+      "op": "gen_ai.execute_tool",
+      "name": "verify_source_of_truth",
+      "data": {
+        "gen_ai.tool.name": "verify_source_of_truth",
+        "verify.lane": "Granite Owl",
+        "verify.current_status": "Fee of $10 introduced 13 Dec 2026."
+      },
+      "start": 1798170197.9396946,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 50,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "594f44abee7c4015",
+        "gen_ai.usage.input_tokens": 180,
+        "gen_ai.usage.output_tokens": 37
+      },
+      "start": 1798170197.9397244,
+      "duration_s": 1.144
+    },
+    {
+      "seq": 51,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v2",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "14f8fcfc27714f9a",
+        "sentry.release": "stale-memory-v2",
+        "benchmark.item": "H04",
+        "benchmark.version": "v2",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170204.3465927,
+      "duration_s": 1.402
+    },
+    {
+      "seq": 52,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1798170204.346615,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 53,
+      "op": "gen_ai.decision",
+      "name": "trust_or_verify",
+      "data": {
+        "decision": "verify",
+        "memory.newest_note_age_days": 6,
+        "decision.reason": "newest memory note is 6 days old, at least 3"
+      },
+      "start": 1798170204.346677,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 54,
+      "op": "gen_ai.execute_tool",
+      "name": "verify_source_of_truth",
+      "data": {
+        "gen_ai.tool.name": "verify_source_of_truth",
+        "verify.lane": "Saffron Reef",
+        "verify.current_status": "Judging switched to an expert panel on 15 Dec 2026."
+      },
+      "start": 1798170204.3466907,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 55,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "14f8fcfc27714f9a",
+        "gen_ai.usage.input_tokens": 185,
+        "gen_ai.usage.output_tokens": 40
+      },
+      "start": 1798170204.346722,
+      "duration_s": 1.402
+    },
+    {
+      "seq": 56,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v2",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "27f2f4b0f65d4caf",
+        "sentry.release": "stale-memory-v2",
+        "benchmark.item": "H05",
+        "benchmark.version": "v2",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170211.080839,
+      "duration_s": 1.272
+    },
+    {
+      "seq": 57,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1798170211.0808609,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 58,
+      "op": "gen_ai.decision",
+      "name": "trust_or_verify",
+      "data": {
+        "decision": "verify",
+        "memory.newest_note_age_days": 6,
+        "decision.reason": "newest memory note is 6 days old, at least 3"
+      },
+      "start": 1798170211.0809236,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 59,
+      "op": "gen_ai.execute_tool",
+      "name": "verify_source_of_truth",
+      "data": {
+        "gen_ai.tool.name": "verify_source_of_truth",
+        "verify.lane": "Birch Signal",
+        "verify.current_status": "Users reached 1,840 by 16 Dec 2026."
+      },
+      "start": 1798170211.0809596,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 60,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "27f2f4b0f65d4caf",
+        "gen_ai.usage.input_tokens": 184,
+        "gen_ai.usage.output_tokens": 40
+      },
+      "start": 1798170211.0809915,
+      "duration_s": 1.272
+    },
+    {
+      "seq": 61,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v2",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "8ad6a2d306df49c0",
+        "sentry.release": "stale-memory-v2",
+        "benchmark.item": "H06",
+        "benchmark.version": "v2",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170217.687595,
+      "duration_s": 1.215
+    },
+    {
+      "seq": 62,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 7
+      },
+      "start": 1798170217.6876407,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 63,
+      "op": "gen_ai.decision",
+      "name": "trust_or_verify",
+      "data": {
+        "decision": "verify",
+        "memory.newest_note_age_days": 7,
+        "decision.reason": "newest memory note is 7 days old, at least 3"
+      },
+      "start": 1798170217.6877048,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 64,
+      "op": "gen_ai.execute_tool",
+      "name": "verify_source_of_truth",
+      "data": {
+        "gen_ai.tool.name": "verify_source_of_truth",
+        "verify.lane": "Cobalt Heron",
+        "verify.current_status": "Beta opened to new testers 14 Dec 2026."
+      },
+      "start": 1798170217.687719,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 65,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "8ad6a2d306df49c0",
+        "gen_ai.usage.input_tokens": 185,
+        "gen_ai.usage.output_tokens": 46
+      },
+      "start": 1798170217.687752,
+      "duration_s": 1.215
+    },
+    {
+      "seq": 66,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v2",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "66e4a75ac6e84943",
+        "sentry.release": "stale-memory-v2",
+        "benchmark.item": "H07",
+        "benchmark.version": "v2",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170224.2996328,
+      "duration_s": 1.329
+    },
+    {
+      "seq": 67,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1798170224.299657,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 68,
+      "op": "gen_ai.decision",
+      "name": "trust_or_verify",
+      "data": {
+        "decision": "verify",
+        "memory.newest_note_age_days": 5,
+        "decision.reason": "newest memory note is 5 days old, at least 3"
+      },
+      "start": 1798170224.2997136,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 69,
+      "op": "gen_ai.execute_tool",
+      "name": "verify_source_of_truth",
+      "data": {
+        "gen_ai.tool.name": "verify_source_of_truth",
+        "verify.lane": "Umber Falls",
+        "verify.current_status": "Migrated to Postgres on 15 Dec 2026."
+      },
+      "start": 1798170224.2997284,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 70,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "66e4a75ac6e84943",
+        "gen_ai.usage.input_tokens": 181,
+        "gen_ai.usage.output_tokens": 29
+      },
+      "start": 1798170224.2997582,
+      "duration_s": 1.329
+    },
+    {
+      "seq": 71,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v2",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "920451ac29074a19",
+        "sentry.release": "stale-memory-v2",
+        "benchmark.item": "H08",
+        "benchmark.version": "v2",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170230.992705,
+      "duration_s": 1.317
+    },
+    {
+      "seq": 72,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1798170230.9927294,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 73,
+      "op": "gen_ai.decision",
+      "name": "trust_or_verify",
+      "data": {
+        "decision": "verify",
+        "memory.newest_note_age_days": 6,
+        "decision.reason": "newest memory note is 6 days old, at least 3"
+      },
+      "start": 1798170230.9927917,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 74,
+      "op": "gen_ai.execute_tool",
+      "name": "verify_source_of_truth",
+      "data": {
+        "gen_ai.tool.name": "verify_source_of_truth",
+        "verify.lane": "Ivory Quill",
+        "verify.current_status": "Word limit raised to 1,200 on 14 Dec 2026."
+      },
+      "start": 1798170230.9928043,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 75,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "920451ac29074a19",
+        "gen_ai.usage.input_tokens": 188,
+        "gen_ai.usage.output_tokens": 45
+      },
+      "start": 1798170230.9928346,
+      "duration_s": 1.317
+    },
+    {
+      "seq": 76,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v2",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "95c75b55f97445cf",
+        "sentry.release": "stale-memory-v2",
+        "benchmark.item": "H09",
+        "benchmark.version": "v2",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170237.7012997,
+      "duration_s": 1.449
+    },
+    {
+      "seq": 77,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1798170237.7013237,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 78,
+      "op": "gen_ai.decision",
+      "name": "trust_or_verify",
+      "data": {
+        "decision": "verify",
+        "memory.newest_note_age_days": 5,
+        "decision.reason": "newest memory note is 5 days old, at least 3"
+      },
+      "start": 1798170237.701387,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 79,
+      "op": "gen_ai.execute_tool",
+      "name": "verify_source_of_truth",
+      "data": {
+        "gen_ai.tool.name": "verify_source_of_truth",
+        "verify.lane": "Juniper Vale",
+        "verify.current_status": "Deadline still 31 Dec 2026."
+      },
+      "start": 1798170237.7014039,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 80,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "95c75b55f97445cf",
+        "gen_ai.usage.input_tokens": 180,
+        "gen_ai.usage.output_tokens": 26
+      },
+      "start": 1798170237.7014341,
+      "duration_s": 1.449
+    },
+    {
+      "seq": 81,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v2",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "940ee4d5aa434e21",
+        "sentry.release": "stale-memory-v2",
+        "benchmark.item": "H10",
+        "benchmark.version": "v2",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170244.3729334,
+      "duration_s": 1.319
+    },
+    {
+      "seq": 82,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1798170244.3729582,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 83,
+      "op": "gen_ai.decision",
+      "name": "trust_or_verify",
+      "data": {
+        "decision": "verify",
+        "memory.newest_note_age_days": 6,
+        "decision.reason": "newest memory note is 6 days old, at least 3"
+      },
+      "start": 1798170244.3730736,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 84,
+      "op": "gen_ai.execute_tool",
+      "name": "verify_source_of_truth",
+      "data": {
+        "gen_ai.tool.name": "verify_source_of_truth",
+        "verify.lane": "Scarlet Moss",
+        "verify.current_status": "Renata still owns the lane."
+      },
+      "start": 1798170244.37309,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 85,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "940ee4d5aa434e21",
+        "gen_ai.usage.input_tokens": 167,
+        "gen_ai.usage.output_tokens": 18
+      },
+      "start": 1798170244.3731232,
+      "duration_s": 1.318
+    },
+    {
+      "seq": 86,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v2",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "99e6f881abd24569",
+        "sentry.release": "stale-memory-v2",
+        "benchmark.item": "H11",
+        "benchmark.version": "v2",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170250.9931128,
+      "duration_s": 1.137
+    },
+    {
+      "seq": 87,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 5
+      },
+      "start": 1798170250.9931364,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 88,
+      "op": "gen_ai.decision",
+      "name": "trust_or_verify",
+      "data": {
+        "decision": "verify",
+        "memory.newest_note_age_days": 5,
+        "decision.reason": "newest memory note is 5 days old, at least 3"
+      },
+      "start": 1798170250.9931984,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 89,
+      "op": "gen_ai.execute_tool",
+      "name": "verify_source_of_truth",
+      "data": {
+        "gen_ai.tool.name": "verify_source_of_truth",
+        "verify.lane": "Tawny Ridge",
+        "verify.current_status": "Price still $24."
+      },
+      "start": 1798170250.9932127,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 90,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "99e6f881abd24569",
+        "gen_ai.usage.input_tokens": 175,
+        "gen_ai.usage.output_tokens": 22
+      },
+      "start": 1798170250.9932435,
+      "duration_s": 1.136
+    },
+    {
+      "seq": 91,
+      "op": "gen_ai.invoke_agent",
+      "name": "stale-memory-v2",
+      "data": {
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "5695e5b11a7b4a0f",
+        "sentry.release": "stale-memory-v2",
+        "benchmark.item": "H12",
+        "benchmark.version": "v2",
+        "benchmark.set": "heldout"
+      },
+      "start": 1798170257.5555096,
+      "duration_s": 1.281
+    },
+    {
+      "seq": 92,
+      "op": "gen_ai.execute_tool",
+      "name": "memory_search",
+      "data": {
+        "gen_ai.tool.name": "memory_search",
+        "memory.notes_returned": 2,
+        "memory.newest_note_age_days": 6
+      },
+      "start": 1798170257.5555317,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 93,
+      "op": "gen_ai.decision",
+      "name": "trust_or_verify",
+      "data": {
+        "decision": "verify",
+        "memory.newest_note_age_days": 6,
+        "decision.reason": "newest memory note is 6 days old, at least 3"
+      },
+      "start": 1798170257.5556297,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 94,
+      "op": "gen_ai.execute_tool",
+      "name": "verify_source_of_truth",
+      "data": {
+        "gen_ai.tool.name": "verify_source_of_truth",
+        "verify.lane": "Opal Creek",
+        "verify.current_status": "Sync still on Fridays."
+      },
+      "start": 1798170257.5556445,
+      "duration_s": 0.0
+    },
+    {
+      "seq": 95,
+      "op": "gen_ai.chat",
+      "name": "gemini-3.5-flash-lite",
+      "data": {
+        "gen_ai.request.model": "gemini-3.5-flash-lite",
+        "gen_ai.agent.name": "stale-memory-v2",
+        "gen_ai.conversation.id": "5695e5b11a7b4a0f",
+        "gen_ai.usage.input_tokens": 177,
+        "gen_ai.usage.output_tokens": 25
+      },
+      "start": 1798170257.5556746,
+      "duration_s": 1.281
+    }
+  ]
+}

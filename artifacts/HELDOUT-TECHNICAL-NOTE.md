@@ -1,0 +1,2 @@
+First heldout invocation 25 Dec 2026 failed before any model call or envelope: held-out items use probe free-text format, structured runner raised KeyError stale_option on item 1. No question was answered, nothing sent to Sentry. Runner adapted to probe prompt and scorer exactly, then the single real run proceeded.
+Second invocation also failed before any model call: importing probe collided with entry dataset module name. Prompt and scorer inlined verbatim from probe.py. Still no held-out question answered before the real run.

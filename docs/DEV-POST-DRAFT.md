@@ -4,24 +4,29 @@ published: false
 tags: devchallenge, sentrychallenge
 ---
 
-<!-- DRAFT, not for posting yet. Remaining gates before this can be
-     published: the title claim about Sentry only becomes true after the
-     real Sentry DSN run with five surface screenshots replacing
-     every PLACEHOLDER below, final held-out traced run, public repo and
-     demo links, and the owner's final approval. Internal deadline
-     27 Dec 2026 15:59 WITA, official deadline 28 Dec 2026 15:59 WITA. -->
+<!-- DRAFT, not for posting yet. Real Sentry traced runs are done
+     25 Dec 2026: smoke traces and the held-out run, all envelopes
+     accepted HTTP 200. Remaining before publishing: five surface
+     screenshots captured from the signed-in Sentry UI replacing the
+     screenshot PLACEHOLDERs below, public repo and demo links, and
+     the owner's final approval. Internal deadline 27 Dec 2026
+     15:59 WITA, official deadline 28 Dec 2026 15:59 WITA. -->
 
 *This is a submission for the [Sentry Agent Tracing Challenge](https://dev.to/challenges/sentry-2026-12-02).*
 
-Two memory entries in this challenge are not this one, and the difference
-is the whole point. DungeonBench traced memory that is too large and too
-expensive, and fixed it with compaction. saient traced a short-term
-failure memory in a wrapper that held back a correct write. My agent had
-neither problem. Its memory was the right size, its writes succeeded, and
-it still answered wrong 16 times out of 16, because the note it retrieved
-was days old, the world had moved, and there was no verification span
-between `memory_search` and the model call. This is a story about note
-age and a missing span.
+The other memory entries in this challenge are not this one, and the
+difference is the whole point. DungeonBench traced memory that is too
+large and too expensive, and fixed it with compaction. saient traced a
+short-term failure memory in a wrapper that held back a correct write.
+ForgetProof traced a deleted memory coming back through a background
+summarizer. Hire-a-Guardian traced memory that vanished between turns
+and silently passed a spend it should have blocked. My agent had none
+of those problems. Its memory was the right size, its writes succeeded,
+nothing was deleted, and nothing was forgotten. It still answered wrong
+16 times out of 16, because the note it retrieved was days old, the
+world had moved, and there was no verification span between
+`memory_search` and the model call. This is a story about note age and
+a missing span.
 
 ## What I Built
 
@@ -149,32 +154,62 @@ letting it hide inside a total. A smarter trigger, one that verifies
 volatile claim types and trusts stable ones, is the obvious next step,
 and the decision span is where it would live.
 
-Money cost is deliberately not claimed in this draft. Token counts are
-provider usage. A money figure will only appear once it is computed from
-public per-token prices and labeled as an estimate.
+Money cost, as an estimate from public list prices only: at $0.30 per
+1M input tokens and $2.50 per 1M output tokens for
+gemini-3.5-flash-lite standard tier, the 24-question development run
+estimates to $0.00364 for v1 and $0.00423 for v2. The runs themselves
+used the free tier, so this is a list-price estimate, not a bill. Being
+right cost about six ten-thousandths of a dollar per 24 questions here.
+The token percentage is the honest number, the money is scale.
 
 ## Traces and Screenshots
 
-PLACEHOLDER, all five surfaces, from the real Sentry run with a real DSN.
-No screenshot in this entry is mocked, and none will be posted until the
-traced run exists:
+The traced runs are real. On 25 Dec 2026 a smoke pair and then the
+held-out set ran with envelopes sent to Sentry ingest, 26 transactions
+in total, every one accepted with HTTP 200 and an event id recorded in
+the repo artifacts. Agent name and release split v1 from v2, each
+question is its own conversation, and the span order in Sentry is the
+span order above. The five screenshots below are captured from that
+account. No screenshot in this entry is mocked.
 
-1. PLACEHOLDER: Agents Overview, stale-memory-v1 versus stale-memory-v2.
-   Caption will point at the run counts and token totals per version.
-2. PLACEHOLDER: Tools view, memory_search versus verify_source_of_truth.
-   Caption will point at 0 verify calls in v1 and 24 in v2.
-3. PLACEHOLDER: Models view, gemini-3.5-flash-lite token usage per
-   version, 5,575 versus 6,703 total provider tokens.
-4. PLACEHOLDER: Conversations view for one changed question, showing the
-   note age and the decision in sequence.
-5. PLACEHOLDER: Trace waterfall for one v1 stale case next to the same
-   question in v2, with the missing verification span in v1 and the
-   decision plus verify spans in v2 called out.
+1. PLACEHOLDER IMAGE: Agents Overview, stale-memory-v1 versus
+   stale-memory-v2. Caption: run counts and token totals per version,
+   same questions, the only difference is the verify path.
+2. PLACEHOLDER IMAGE: Tools view, memory_search versus
+   verify_source_of_truth. Caption: 0 verify calls in v1, 12 in the
+   held-out v2 run and 24 in the development v2 run. The missing tool
+   call is the bug.
+3. PLACEHOLDER IMAGE: Models view, gemini-3.5-flash-lite token usage.
+   Caption: provider tokens per version, 5,575 versus 6,703 on the
+   development set, 2,019 versus 2,556 on held-out.
+4. PLACEHOLDER IMAGE: Conversations view for one changed question.
+   Caption: memory_search returns a note days old, then in v2 the
+   trust_or_verify decision and the verify call appear before the
+   model answers.
+5. PLACEHOLDER IMAGE: Trace waterfall, one v1 stale case next to the
+   same question in v2. Caption: in v1 there is nothing between the
+   aged note and the confident wrong answer. In v2 the decision span
+   records the note age and reason, then verification runs.
 
-PLACEHOLDER: held-out result paragraph. A 12-question held-out set was
-written before the probe and has not been touched. It runs once, at the
-end, under real Sentry tracing, and its numbers, good or bad, replace
-this placeholder before posting.
+Held-out result, run once at the end under real Sentry tracing, 12
+questions written before the probe and untouched until 25 Dec 2026,
+8 changed and 4 controls, prediction locked before the run. By the
+locked phrase scorer: v1 stale_wrong 7 of 8 changed, hedged 1, correct
+0, controls 4 of 4, 2,019 provider tokens, mean latency 1.359 s, 0
+verify spans. V2 stale_wrong 0 of 8, correct 3, hedged 5, controls 4
+of 4, 2,556 provider tokens (plus 26.6 percent), mean latency 1.290 s,
+12 verify spans. All 24 envelopes returned HTTP 200 from Sentry
+ingest.
+
+The scorer miss is reported as locked: v2 scorer-correct 3 of 8 is
+below the at least 80 percent prediction. Manual audit explains why
+without changing the number: all 5 hedged v2 answers state the new
+value first and mention the old value as history, like "runs on
+Postgres, having migrated from SQLite", and the phrase scorer marks
+any answer containing both as hedged. Read manually, v2 gave the
+current value on all 8 changed questions and v1 stated the stale value
+on all 8. The scorer number stays primary. A scorer that punishes
+explaining the change is itself a finding about evaluating agents.
 
 ## Bonus: wasted tokens, found by the trace
 

@@ -25,19 +25,19 @@ Winners announced 7 Jan 2027. Sentry work must not displace Night Shift
 
 ## Open gates, in order
 
-- [ ] Owner: free Sentry Developer account, no card, no trial. DSN
+- [x] Owner: free Sentry Developer account, no card, no trial. DSN
       provided through a secure environment path, never in chat.
-- [ ] Span smoke test on the real account: one v1 and one v2 question,
+- [x] Span smoke test on the real account (25 Dec 2026, envelopes HTTP 200 both versions, dev item B01 stale_wrong v1 and correct v2; UI rendering still to confirm by screenshot): one v1 and one v2 question,
       confirm memory and decision spans render on the free plan. Fallback
       if they render poorly: clearly named manual tool spans, which still
       satisfy model call, tool call, and token usage requirements.
-- [ ] Final held-out run, once, under real Sentry tracing. The
+- [x] Final held-out run, once, under real Sentry tracing (25 Dec 2026, 24 envelopes HTTP 200, scorer v1 stale_wrong 7 of 8, v2 correct 3 of 8 hedged 5 manual audit 8 of 8 current value, tokens plus 26.6 percent). The
       12-question held-out set has not been touched. Its numbers go into
       the post good or bad. No tuning after seeing them.
 - [ ] Five Sentry surfaces screenshotted with captions: Agents Overview,
       Tools, Models, Conversations, trace waterfall. Export traces
       locally at once, span retention is 30 days.
-- [ ] Money cost computed from public per-token prices and labeled as an
+- [x] Money cost computed from public per-token prices and labeled as an
       estimate, or the post keeps token counts only. No invented price.
 - [ ] Owner approval, then public repo. Nothing is pushed before that.
 - [ ] Owner approval, then public demo link or a real-run video. Demo
