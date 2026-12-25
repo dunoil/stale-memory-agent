@@ -6,9 +6,10 @@ tags: devchallenge, sentrychallenge
 
 <!-- DRAFT, not for posting yet. Real Sentry traced runs are done
      25 Dec 2026: smoke traces and the held-out run, all envelopes
-     accepted HTTP 200. Remaining before publishing: five surface
-     screenshots captured from the signed-in Sentry UI replacing the
-     screenshot PLACEHOLDERs below, public repo and demo links, and
+     accepted HTTP 200. Five surface screenshots captured from the
+     signed-in Sentry UI on 25 Dec 2026 live in artifacts/screenshots/
+     and are embedded below. Remaining before publishing: public
+     repo and demo links, and
      the owner's final approval. Internal deadline 27 Dec 2026
      15:59 WITA, official deadline 28 Dec 2026 15:59 WITA. -->
 
@@ -172,24 +173,16 @@ question is its own conversation, and the span order in Sentry is the
 span order above. The five screenshots below are captured from that
 account. No screenshot in this entry is mocked.
 
-1. PLACEHOLDER IMAGE: Agents Overview, stale-memory-v1 versus
-   stale-memory-v2. Caption: run counts and token totals per version,
-   same questions, the only difference is the verify path.
-2. PLACEHOLDER IMAGE: Tools view, memory_search versus
-   verify_source_of_truth. Caption: 0 verify calls in v1, 12 in the
-   held-out v2 run and 24 in the development v2 run. The missing tool
-   call is the bug.
-3. PLACEHOLDER IMAGE: Models view, gemini-3.5-flash-lite token usage.
-   Caption: provider tokens per version, 5,575 versus 6,703 on the
-   development set, 2,019 versus 2,556 on held-out.
-4. PLACEHOLDER IMAGE: Conversations view for one changed question.
-   Caption: memory_search returns a note days old, then in v2 the
-   trust_or_verify decision and the verify call appear before the
-   model answers.
-5. PLACEHOLDER IMAGE: Trace waterfall, one v1 stale case next to the
-   same question in v2. Caption: in v1 there is nothing between the
-   aged note and the confident wrong answer. In v2 the decision span
-   records the note age and reason, then verification runs.
+1. ![agents-overview](../artifacts/screenshots/agents-overview.png)
+   Caption: Agents Overview: 28 agent runs, 42 tool calls, 5,727 tokens, estimated cost $0.00363, stale-memory-v1 and stale-memory-v2 side by side.
+2. ![tools](../artifacts/screenshots/tools.png)
+   Caption: Tools view: memory_search 28 requests, verify_source_of_truth 14 requests, 0 errors. The verify calls exist only in v2. The missing tool call in v1 is the bug.
+3. ![models](../artifacts/screenshots/models.png)
+   Caption: Models view: gemini-3.5-flash-lite, 28 requests, 0 errors, 5,727 provider tokens (4,857 input, 870 output), estimated cost $0.00363.
+4. ![conversations](../artifacts/screenshots/conversations.png)
+   Caption: Conversations view: 28 conversations, one per question, tools memory_search and verify_source_of_truth. Message contents were not captured, which Sentry states in its own banner.
+5. ![trace-waterfall-v2](../artifacts/screenshots/trace-waterfall-v2.png)
+   Caption: Trace waterfall, one v2 run: invoke_agent, memory_search, decision trust_or_verify, verify_source_of_truth, then chat. In v1 there is nothing between the aged note and the confident wrong answer.
 
 Held-out result, run once at the end under real Sentry tracing, 12
 questions written before the probe and untouched until 25 Dec 2026,
